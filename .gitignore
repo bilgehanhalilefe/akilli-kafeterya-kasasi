@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+kayitlar/
+veri/
+veri_seti/
+hazir_veri/
+egitim/
+degerlendirme/
+*_log.txt
+*.zip
+yolo26*.pt
+yoloe-*.pt
+mobileclip*.ts

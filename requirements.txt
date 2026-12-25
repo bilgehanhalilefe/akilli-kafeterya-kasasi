@@ -1,0 +1,5 @@
+ultralytics>=8.4.0
+gradio>=6.0,<7
+ollama>=0.6
+opencv-python>=4.10
+pyyaml>=6.0

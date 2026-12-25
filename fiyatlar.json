@@ -1,0 +1,8 @@
+{
+  "corba": {"ad": "Çorba", "fiyat": 45},
+  "ana_yemek": {"ad": "Ana Yemek", "fiyat": 90},
+  "pilav_makarna": {"ad": "Pilav / Makarna", "fiyat": 40},
+  "yan_urun": {"ad": "Salata / Yoğurt / Tatlı", "fiyat": 30},
+  "ekmek": {"ad": "Ekmek", "fiyat": 5},
+  "icecek": {"ad": "İçecek", "fiyat": 15}
+}
